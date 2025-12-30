@@ -1,0 +1,6 @@
+pandas==2.2.3
+PyAutoGUI==0.9.54
+openpyxl==3.1.5
+pynput==1.8.1
+xlsxwriter==3.2.1
+pytesseract==0.3.13
