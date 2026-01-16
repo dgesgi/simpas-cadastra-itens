@@ -9,7 +9,7 @@ import re
 keyboard = keyboard.Controller()
 pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
 
-planilha = pd.read_excel('Itens.xlsx',converters={'Cód. (da Família)':str})
+planilha = pd.read_excel('Itens.xlsx', dtype=str)
 
 def take_screenshot(index):
     os.makedirs('screenshots', exist_ok=True)
